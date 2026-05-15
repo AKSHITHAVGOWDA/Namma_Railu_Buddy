@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "976652050926",
+    "project_id": "nammarailubuddy-ec80d",
+    "storage_bucket": "nammarailubuddy-ec80d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:976652050926:android:6c8d60ce0753086143aeff",
+        "android_client_info": {
+          "package_name": "com.example.nammarailubuddy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcltiOjczON8zza835LAWft5XMD-EvE34"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
